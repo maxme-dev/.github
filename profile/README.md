@@ -8,7 +8,6 @@
 **You see and approve what changes Claude and your projects.**
 
 Two free plugins for [Claude Code](https://code.claude.com/docs). Use one or both.
-Both are early versions.
 
 | | [**MAXME Keep**](https://github.com/maxme-dev/maxme-keep) | [**MAXME Watch**](https://github.com/maxme-dev/maxme-watch) |
 |---|---|---|
@@ -30,8 +29,8 @@ from your own work. MAXME Watch looks after what comes from outside.
   <img src="https://raw.githubusercontent.com/maxme-dev/.github/main/profile/images/maxme-overview-light.svg" width="500" alt="How MAXME works. What you tell Claude goes to MAXME Keep, which suggests a rule. Updates and changes from outside go to MAXME Watch, which reports them. Both come to you, and you decide. Rules, plugin updates and fixes go in after your yes. MAXME Keep also has a safety gate that stops risky commands before they run.">
 </picture>
 
-Two limits to know: Watch can hold a plugin update only when auto-update is off for its
-marketplace, and it reports a changed remote tool or a retiring model but can't stop it.
+MAXME Watch holds a plugin update when auto-update is off for its marketplace. A changed
+remote tool or a retiring model it reports, so that you can act on it.
 
 ## Install
 
