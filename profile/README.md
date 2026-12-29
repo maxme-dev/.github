@@ -2,7 +2,7 @@
 
 **You see and approve what changes Claude and your projects.**
 
-Two free, open-source plugins for [Claude Code](https://code.claude.com/docs). Use
+Two free plugins for [Claude Code](https://code.claude.com/docs). Use
 one or both. Both are early versions.
 
 | Plugin | What it does |
@@ -35,3 +35,9 @@ Neither plugin has an account or tracking, and there is no MAXME server. Watch l
 things up online, such as package versions; its
 [README](https://github.com/maxme-dev/maxme-watch#what-leaves-your-computer) lists
 what it sends. Keep's is [here](https://github.com/maxme-dev/maxme#your-data).
+
+## Licence
+
+Both plugins are free to use, also at work, but you can't sell them. The code is public
+under the Sustainable Use License: see [Keep's](https://github.com/maxme-dev/maxme/blob/main/LICENSE)
+and [Watch's](https://github.com/maxme-dev/maxme-watch/blob/main/LICENSE).
