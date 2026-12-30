@@ -11,8 +11,8 @@ Two free plugins for [Claude Code](https://code.claude.com/docs). Use one or bot
 
 | | [**MaxKeep**](https://github.com/maxme-dev/maxkeep) | [**MaxWatch**](https://github.com/maxme-dev/maxwatch) |
 |---|---|---|
-| In one line | Keeps the rules you approve, and stops risky commands | Tells you what changed around you, before it surprises you |
-| Use it when | You keep telling Claude the same things | You use plugins, MCP servers, AI models or packages that others update |
+| In one line | Keeps the rules you approve, and stops risky commands | Tells you what changed around you, and what needs a look in your projects |
+| Use it when | You keep telling Claude the same things | You use plugins, MCP servers, AI models or packages that others update, or want to know about exposed keys and known vulnerabilities |
 | What you approve | Each rule, unless you let it add them | Plugin updates and fixes |
 
 ## Why MAXME
@@ -30,7 +30,9 @@ from your own work. MaxWatch looks after what comes from outside.
 </picture>
 
 MaxWatch holds a plugin update when auto-update is off for its marketplace. A changed
-remote tool or a retiring model it reports, so that you can act on it.
+remote tool or a retiring model it reports, so that you can act on it. In the projects
+you add, it also looks for known vulnerabilities, keys left in the code and open database
+rules, and can prepare some fixes as a pull request that you merge.
 
 ## Install
 
@@ -45,7 +47,7 @@ Then install what you want and restart Claude Code:
 | Plugin | Install | First step |
 |---|---|---|
 | MaxKeep | `/plugin install maxkeep@maxme` | [Turn it on in a project](https://github.com/maxme-dev/maxkeep#get-started) |
-| MaxWatch | `/plugin install maxwatch@maxme` | Run `/maxwatch:check` |
+| MaxWatch | `/plugin install maxwatch@maxme` | Claude offers a first check, or type `/maxwatch:check` |
 
 Installed before as MAXME Keep or MAXME Watch? In Claude Code, type
 `/plugin marketplace update maxme`, then `/reload-plugins`. The commands then start with
@@ -53,7 +55,7 @@ Installed before as MAXME Keep or MAXME Watch? In Claude Code, type
 
 ## Your data
 
-Neither plugin has an account or tracking, and there is no MAXME server. Watch looks
+Neither plugin has an account or tracking, and there is no MAXME server. MaxWatch looks
 things up online, such as package versions; its
 [README](https://github.com/maxme-dev/maxwatch#what-leaves-your-computer) lists
 what it sends. MaxKeep's is [here](https://github.com/maxme-dev/maxkeep#your-data).
